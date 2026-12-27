@@ -1,0 +1,5 @@
+# Example for macOS. Omitted options keep their built-in defaults.
+require_background = true
+deny_tools = ["UntrustedTool"]
+deny_prompts = ["[private]"]
+deny_paths = [".env", ".ssh", ".aws", "secrets"]
